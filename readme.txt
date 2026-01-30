@@ -1,4 +1,4 @@
-# Startup Scheme Eligibility Prediction (India)
+Startup Scheme Eligibility Prediction (India)
 
 This project predicts eligibility for Indian government startup/MSME schemes using machine learning and provides an interactive Streamlit dashboard.
 
